@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3eb">
+  <meta name="description" content="Mali’s Atelier, a collection of dresses designed in Dressmaker.">
+  <title>Mali’s Atelier</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalogue.js" defer></script>
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#collection">Skip to collection</a>
+  <header class="masthead shell">
+    <a class="wordmark" href="./" aria-label="Mali’s Atelier home">M<span>✦</span>A</a>
+    <a class="nav-link" href="#collection">The collection <span aria-hidden="true">↘</span></a>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="kicker">A DRESSMAKER LOOKBOOK</p>
+        <h1 id="title">Mali’s <em>Atelier</em></h1>
+        <a class="cta" href="#collection">Browse the dresses <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-pictures" id="feature" aria-label="Featured dresses"></div>
+    </section>
+    <section class="collection shell" id="collection" aria-labelledby="collection-title">
+      <div class="collection-head">
+        <div>
+          <h2 id="collection-title">The collection</h2>
+          <p id="count" aria-live="polite"></p>
+        </div>
+        <div class="controls">
+          <label class="search">
+            <span aria-hidden="true">⌕</span>
+            <input id="search" type="search" placeholder="Search the collection" aria-label="Search by dress, fabric or character">
+          </label>
+          <select id="sort" aria-label="Sort dresses">
+            <option value="new">Newest first</option>
+            <option value="old">Oldest first</option>
+            <option value="az">Dress name A–Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="dresses"></div>
+      <noscript>Enable JavaScript to browse the dresses.</noscript>
+    </section>
+  </main>
+  <footer class="shell"><span class="wordmark" aria-hidden="true">M<span>✦</span>A</span><p>Designed by Mali in Dressmaker</p></footer>
+  <dialog id="viewer" aria-labelledby="dress-title">
+    <div class="viewer-inner">
+      <div class="viewer-photo">
+        <img id="large-photo" alt="" width="1920" height="1920">
+      </div>
+      <div class="viewer-copy">
+        <button type="button" class="close" id="close" aria-label="Close dress" autofocus>×</button>
+        <p class="kicker" id="dress-date"></p>
+        <h2 id="dress-title"></h2>
+        <p id="commission"></p>
+        <div class="angles" id="angles" aria-label="Photos of this dress"></div>
+        <a id="full" class="full-link" target="_blank" rel="noopener">Open full-size image <span aria-hidden="true">↗</span></a>
+        <dl id="details"></dl>
+        <div class="viewer-navigation">
+          <button type="button" id="previous">← Previous dress</button>
+          <button type="button" id="next">Next dress →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
